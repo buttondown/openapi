@@ -10652,7 +10652,7 @@
             }
           }
         },
-        "description": "Create a new newsletter. Send `Authorization: Unclaimed` instead of an API key to create an unclaimed newsletter that nobody owns yet: the response's `api_key` can do everything except send email. Unclaimed newsletters are deleted seven days after they are created.",
+        "description": "Create a new newsletter. Send `Authorization: Unclaimed` instead of an API key to create an unclaimed newsletter that nobody owns yet: the response's `api_key` can do everything except send email, and stops working once the newsletter is claimed. Unclaimed newsletters are deleted seven days after they are created.",
         "tags": [
           "Newsletters"
         ],
