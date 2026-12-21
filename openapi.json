@@ -25520,7 +25520,8 @@
         "enum": [
           "collection_empty_invalid",
           "columns_empty_invalid",
-          "columns_invalid"
+          "columns_invalid",
+          "parameters_invalid"
         ],
         "title": "CreateExportErrorCode",
         "type": "string",

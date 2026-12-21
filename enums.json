@@ -585,6 +585,11 @@
       "description": "You passed in at least one column that is not valid for the collection you're exporting.",
       "name": "Invalid columns passed in",
       "variant": "error"
+    },
+    "parameters_invalid": {
+      "description": "You passed in at least one parameter that is not valid for the collection you're exporting.",
+      "name": "Invalid parameters passed in",
+      "variant": "error"
     }
   },
   "CreateImportErrorCode": {
