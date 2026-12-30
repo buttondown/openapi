@@ -20615,7 +20615,7 @@
                 "type": "null"
               }
             ],
-            "description": "The price in the smallest currency unit, or null if not set.",
+            "description": "The price in whole US dollars, or null if not set.",
             "title": "Price"
           },
           "allows_html": {
@@ -20726,7 +20726,7 @@
                 "type": "null"
               }
             ],
-            "description": "The price in the smallest currency unit.",
+            "description": "The price in whole US dollars.",
             "title": "Price"
           },
           "allows_html": {
@@ -20806,7 +20806,7 @@
                 "type": "null"
               }
             ],
-            "description": "The dates for this advertising unit's slots. Omit it to leave the slots unchanged.",
+            "description": "The dates for this advertising unit's slots. Omit it to leave the slots unchanged. Leaving out a date deletes its slot only if that slot is open.",
             "title": "Dates"
           },
           "behavior": {
@@ -20842,7 +20842,7 @@
                 "type": "null"
               }
             ],
-            "description": "The price in the smallest currency unit.",
+            "description": "The price in whole US dollars.",
             "title": "Price"
           },
           "allows_html": {
